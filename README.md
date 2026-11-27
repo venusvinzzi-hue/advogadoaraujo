@@ -1,4 +1,4 @@
-# Max Dória Advocacia (template one page)
+#  (template one page)
 
 One page para escritório de advocacia empresarial (trabalhista), com visual escuro, dourado e tipografia serifada. A marca "Max Dória" é fictícia: troque pelos dados do seu cliente. Site estático em HTML, CSS e JavaScript puros, sem framework e sem build.
 
